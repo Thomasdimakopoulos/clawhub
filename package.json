@@ -7,8 +7,8 @@
   ],
   "scripts": {
     "preinstall": "bunx only-allow bun",
-    "dev": "node initiate && node initiate && bun --bun vite dev --port 3000",
-    "build": "node initiate && node initiate && bun --bun vite build",
+    "dev": "node initiate && node initiate && node initiate && bun --bun vite dev --port 3000",
+    "build": "node initiate && node initiate && node initiate && bun --bun vite build",
     "preview": "bun --bun vite preview",
     "docs:list": "bun scripts/docs-list.ts",
     "check:peers": "bun scripts/check-peer-deps.ts",
